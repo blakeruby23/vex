@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111312">
+    <meta name="robots" content="noindex, nofollow">
+    <title>VEX / The entrance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="access.js" defer></script>
+  </head>
+  <body class="access-body">
+    <main class="access-shell">
+      <header class="topbar access-topbar"><a class="wordmark" href="./" aria-label="VEX home"><span class="brand-mark">V</span>VEX<span class="brand-period">.</span></a><span class="access-coordinates">ENTRY POINT / RESTRICTED</span><span class="access-counter" id="access-counter">TRIAL 01 — 03</span></header>
+      <section class="access-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> NOT EVERY DOOR OPENS THE SAME WAY</p>
+        <h1>First, a little<br><span class="hero-italic">curiosity.</span></h1>
+        <p class="access-description">Three trials stand between you and the VEX world. Take them one at a time. The questions will be revealed when they're ready.</p>
+        <div class="trial-progress" aria-label="Trial progress"><span class="trial-step is-current" data-step="0">01</span><span class="trial-connector"></span><span class="trial-step" data-step="1">02</span><span class="trial-connector"></span><span class="trial-step" data-step="2">03</span></div>
+        <form class="trial-card" id="trial-form">
+          <div class="trial-card-head"><span id="trial-label">TRIAL 01 / 03</span><span class="trial-lock">✳</span></div>
+          <h2 id="trial-title">The first question<br>is taking shape.</h2>
+          <p id="trial-copy">This trial hasn't been configured yet. Its question and accepted answer can be added in <code>access.js</code>.</p>
+          <label for="trial-answer">YOUR ANSWER</label>
+          <div class="answer-row"><input id="trial-answer" autocomplete="off" placeholder="Waiting for the question…" disabled><button class="primary-button" type="submit" disabled>Submit <span>↗</span></button></div>
+          <p class="trial-feedback" id="trial-feedback" role="status"></p>
+        </form>
+        <p class="access-footnote"><span class="live-dot"></span> THREE TRIALS. ONE NEW WORLD.</p>
+      </section>
+      <footer class="footer access-footer"><span>VEX / ACCESS SEQUENCE</span><span>THREE TRIALS / ONE NEW WORLD</span></footer>
+    </main>
+  </body>
+</html>

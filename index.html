@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111312">
+    <meta name="description" content="VEX — play with curiosity. A world of interactive challenges.">
+    <title>VEX — Play with curiosity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="VEX home"><span class="brand-mark">V</span>VEX<span class="brand-period">.</span></a>
+        <div class="topbar-center"><span class="live-dot"></span> A WORLD IN MOTION <span class="topbar-separator">/</span> COMMUNITY / WORLDWIDE</div>
+        <button class="profile-button" id="edit-profile" type="button"><span class="avatar" id="header-avatar">V</span><span id="header-name">VISITOR</span><span class="arrow">↗</span></button>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT OBSESSION STARTS HERE</p>
+            <h1>Play with<br><span class="hero-italic">curiosity.</span></h1>
+            <p class="hero-description">A different kind of playground. Take on little challenges, collect points, and see how far your curiosity can take you.</p>
+            <a class="primary-button" href="#missions">Explore today's missions <span>↘</span></a>
+          </div>
+          <div class="hero-art" aria-label="Abstract VEX orbital illustration" role="img">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+            <div class="orbit-core"><span>V</span></div>
+            <span class="orbit-label label-top">01 / DISCOVER</span>
+            <span class="orbit-label label-bottom">STAY CURIOUS — STAY WEIRD</span>
+            <span class="orbit-spark spark-one">✳</span><span class="orbit-spark spark-two">+</span>
+          </div>
+          <div class="hero-foot"><span>SCROLL TO EXPLORE</span><span class="hero-foot-line"></span><span>01 — 03</span></div>
+        </section>
+
+        <section class="stats-strip" aria-label="Community statistics">
+          <div><span class="stat-number">08.4<span>K</span></span><span class="stat-label">PLAYERS WORLDWIDE</span></div>
+          <div><span class="stat-number">124</span><span class="stat-label">NEW MISSIONS TODAY</span></div>
+          <div><span class="stat-number">36<span>°</span></span><span class="stat-label">CURIOSITY LEVEL</span></div>
+          <p>GOOD THINGS HAPPEN<br>WHEN YOU <span>SHOW UP.</span></p>
+        </section>
+
+        <section class="content-grid" id="missions">
+          <div class="missions-column">
+            <div class="section-heading">
+              <div><p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SOMETHING FOR TODAY</p><h2>Open missions<span class="heading-dot">.</span></h2></div>
+              <span class="section-index">01 / 03</span>
+            </div>
+            <p class="section-intro">No pressure. Just a few ways to make an ordinary day a little less ordinary.</p>
+            <div class="mission-list" id="mission-list"></div>
+          </div>
+          <aside class="leaderboard-card">
+            <div class="card-topline"><span>THE PEOPLE'S BOARD</span><span class="live-dot"></span></div>
+            <h2>Curiosity<br>looks good<br>on you<span class="heading-dot">.</span></h2>
+            <div class="board-tabs"><span class="tab-active">THIS WEEK</span><span>ALL TIME</span></div>
+            <ol class="leaderboard" id="leaderboard"></ol>
+            <div class="board-foot"><span>THE TOP ISN'T THE POINT.</span><span class="board-star">✳</span></div>
+          </aside>
+        </section>
+
+        <section class="profile-strip">
+          <div class="profile-copy"><p class="eyebrow"><span class="eyebrow-line"></span> YOUR CORNER OF THE WORLD</p><h2>Make it<br><span class="hero-italic">your own.</span></h2><p>Pick a name, make a mark, and start collecting moments worth remembering.</p><button class="text-button" id="edit-profile-secondary" type="button">Set up your profile <span>↗</span></button></div>
+          <div class="profile-preview">
+            <div class="profile-card-top"><span>VEX / PLAYER CARD</span><span>NO. 0001</span></div>
+            <div class="profile-avatar" id="profile-avatar">V</div>
+            <h3 id="profile-name">New here?</h3>
+            <p class="profile-handle" id="profile-handle">@your-next-chapter</p>
+            <div class="profile-divider"></div>
+            <div class="profile-stats"><div><strong id="profile-points">000</strong><span>POINTS</span></div><div><strong id="profile-completed">00</strong><span>MISSIONS</span></div><div><strong>∞</strong><span>POTENTIAL</span></div></div>
+            <span class="profile-card-stamp">VEX<br>WORLD</span>
+          </div>
+          <span class="profile-orbit"></span>
+        </section>
+      </main>
+      <footer class="footer"><a class="wordmark" href="./"><span class="brand-mark">V</span>VEX<span class="brand-period">.</span></a><span>MAKE ROOM FOR THE UNEXPECTED.</span><span>VEX / WORLDWIDE</span></footer>
+    </div>
+
+    <dialog class="profile-dialog" id="profile-dialog">
+      <form method="dialog" id="profile-form">
+        <button class="dialog-close" aria-label="Close" value="cancel">×</button>
+        <p class="eyebrow"><span class="eyebrow-line"></span> START YOUR STORY</p>
+        <h2>What should<br>we call you?</h2>
+        <label for="player-name">YOUR PLAYER NAME</label>
+        <input id="player-name" name="player-name" maxlength="20" minlength="2" autocomplete="nickname" placeholder="Something memorable" required>
+        <p class="dialog-note">This demo saves your profile on this device only.</p>
+        <button class="primary-button dialog-submit" type="submit">Let's go <span>↗</span></button>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
