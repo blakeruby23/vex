@@ -1,4 +1,3 @@
-
 // VEX — ACCESS TRIALS
 // Demo gate only. Answers are visible to visitors.
 
@@ -91,3 +90,4 @@ form.addEventListener("submit", (event) => {
 });
 
 renderTrial();
+
