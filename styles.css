@@ -231,21 +231,21 @@ h1, h2, h3, p { margin-top: 0; }
   margin-bottom: 60px;
 }
 
-.stat-card,
-.achievement-card,
-.activity-card {
+.profile-page .stat-card,
+.profile-page .achievement-card,
+.profile-page .activity-card {
   background: rgba(255,255,255,0.035);
   border: 1px solid rgba(255,255,255,0.09);
   border-radius: 14px;
   padding: 22px;
 }
 
-.stat-card span {
+.profile-page .stat-card span {
   font-size: 32px;
   font-weight: 600;
 }
 
-.stat-card p {
+.profile-page .stat-card p {
   font-size: 10px;
   letter-spacing: 2px;
   opacity: 0.55;
