@@ -166,3 +166,142 @@ h1, h2, h3, p { margin-top: 0; }
   .footer { min-height: 100px; padding: 18px 7%; flex-wrap: wrap; gap: 10px 18px; }.footer > span:nth-child(2) { display: none; }
   .access-topbar { padding: 0 5%; }.access-coordinates { display: none; }.access-content { margin: 65px auto 48px; }.access-content h1 { font-size: 66px; }.trial-card { padding: 19px; }.answer-row { flex-direction: column; }.answer-row .primary-button { width: 100%; }.access-footer { font-size: 7px; }
 }
+/* VEX PROFILE */
+
+.profile-page {
+  width: min(900px, 100%);
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+.back-link {
+  display: inline-block;
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.65;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 55px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 45px;
+}
+
+.profile-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #252a27;
+  border: 1px solid #526057;
+  font-size: 42px;
+}
+
+.profile-avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-info h1 {
+  font-size: clamp(32px, 6vw, 52px);
+  margin: 8px 0;
+}
+
+.profile-info p {
+  opacity: 0.7;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  opacity: 0.6;
+}
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 60px;
+}
+
+.stat-card,
+.achievement-card,
+.activity-card {
+  background: rgba(255,255,255,0.035);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.stat-card span {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.stat-card p {
+  font-size: 10px;
+  letter-spacing: 2px;
+  opacity: 0.55;
+}
+
+.profile-section {
+  margin-bottom: 55px;
+}
+
+.profile-section h2 {
+  font-size: 27px;
+  margin: 10px 0 22px;
+}
+
+.achievements-list,
+.activity-list {
+  display: grid;
+  gap: 12px;
+}
+
+.achievement-card {
+  font-size: 15px;
+}
+
+.activity-card h3 {
+  margin: 0 0 8px;
+}
+
+.activity-card p {
+  opacity: 0.55;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.activity-card span {
+  font-size: 13px;
+}
+
+.empty-state {
+  opacity: 0.5;
+  padding: 15px 0;
+}
+
+@media (max-width: 550px) {
+  .profile-page {
+    padding: 28px 18px 60px;
+  }
+
+  .profile-header {
+    gap: 16px;
+  }
+
+  .profile-avatar {
+    width: 82px;
+    height: 82px;
+    font-size: 32px;
+    flex-shrink: 0;
+  }
+}
