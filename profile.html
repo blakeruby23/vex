@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111312">
+  <title>VEX — Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main class="profile-page">
+    <a href="./" class="back-link">← BACK TO VEX</a>
+
+    <section class="profile-header">
+      <div class="profile-avatar" id="profileAvatar">
+        V
+      </div>
+
+      <div class="profile-info">
+        <p class="eyebrow">VEX EXPLORER</p>
+        <h1 id="profileName">Explorer</h1>
+        <p id="profileBio">A new adventure begins here.</p>
+      </div>
+    </section>
+
+    <section class="profile-stats">
+      <div class="stat-card">
+        <span id="profilePoints">0</span>
+        <p>TOTAL XP</p>
+      </div>
+
+      <div class="stat-card">
+        <span id="profileMissions">0</span>
+        <p>MISSIONS</p>
+      </div>
+    </section>
+
+    <section class="profile-section">
+      <p class="eyebrow">ACHIEVEMENTS</p>
+      <h2>Your journey</h2>
+      <div id="profileAchievements" class="achievements-list">
+        <p class="empty-state">Your achievements will appear here.</p>
+      </div>
+    </section>
+
+    <section class="profile-section">
+      <p class="eyebrow">ACTIVITY</p>
+      <h2>Recent missions</h2>
+      <div id="profileActivity" class="activity-list">
+        <p class="empty-state">Your completed missions will appear here.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js" defer></script>
+  <script src="profile.js" defer></script>
+</body>
+</html>
